@@ -4,3 +4,7 @@ Thumbs.db
 *~
 .vscode/
 .idea/
+
+# Secrets & tooling — never commit
+.env
+node_modules/

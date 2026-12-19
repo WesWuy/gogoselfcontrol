@@ -1,0 +1,9 @@
+{
+  "name": "gogoselfcontrol-higgsfield-tools",
+  "private": true,
+  "type": "module",
+  "description": "Local Higgsfield generation wrapper for the GoGoSelfControl site (not deployed).",
+  "dependencies": {
+    "@higgsfield/client": "latest"
+  }
+}
